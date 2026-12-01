@@ -22,6 +22,11 @@ Programme :
 
 ⚠️ Pour les mineurs, il faut l’autorisation des parents pour recevoir le baptême.
 
+Vous avez des questions ? on a préparé des **FAQ ("foires aux questions")** pour y voir plus clair :
+- [sur la préparation au baptême](/faq/faq-du-bapteme/)
+- [sur le baptême par immersion](/faq/faq-du-bapteme-par-immersion/),
+- et [sur la préparation à la confirmation](/faq/faq-de-la-confirmation/).
+
 # Le programme 2026-2027
 
 En cours de construction, mais notez les week-ends, c’est ce qui devrait ne pas bouger.

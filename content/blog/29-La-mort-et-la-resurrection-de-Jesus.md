@@ -16,6 +16,12 @@ episode:
 
 Ou par votre application de podcast en ajoutant le lien : [https://catechumenat.asaintnicolas.com/feed/podcast.xml](https://catechumenat.asaintnicolas.com/feed/podcast.xml)
 
+<object data="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf" type="application/pdf" width="100%" height="750px">
+    <embed src="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf" type="application/pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
+
 ## Les vidéos du parcours adulte
 
 https://www.youtube.com/watch?v=5STxvPaKki0

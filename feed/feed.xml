@@ -20,6 +20,11 @@
 | &lt;a download=&quot;&quot; href=&quot;https://github.com/catechumenat/catechumenat/raw/refs/heads/main/audio/2026-12-03-La-mort-et-la-resurrection-de-Jesus.mp3&quot;&gt;Télécharger&lt;/a&gt;&lt;/p&gt;
 &lt;/audio&gt;&lt;/p&gt;
 &lt;p&gt;Ou par votre application de podcast en ajoutant le lien : &lt;a href=&quot;https://catechumenat.asaintnicolas.com/feed/podcast.xml&quot;&gt;https://catechumenat.asaintnicolas.com/feed/podcast.xml&lt;/a&gt;&lt;/p&gt;
+&lt;object data=&quot;https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf&quot; type=&quot;application/pdf&quot; width=&quot;100%&quot; height=&quot;750px&quot;&gt;
+    &lt;embed src=&quot;https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf&quot; type=&quot;application/pdf&quot;&gt;
+        &lt;p&gt;This browser does not support PDFs. Please download the PDF to view it: &lt;a href=&quot;https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf&quot;&gt;Download PDF&lt;/a&gt;.&lt;/p&gt;
+    
+&lt;/object&gt;
 &lt;h2 id=&quot;les-videos-du-parcours-adulte&quot;&gt;Les vidéos du parcours adulte&lt;/h2&gt;
 &lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/gh/paulirish/lite-youtube-embed@0.3.3/src/lite-yt-embed.min.css&quot;&gt;
 &lt;script defer=&quot;defer&quot; src=&quot;https://cdn.jsdelivr.net/gh/paulirish/lite-youtube-embed@0.3.3/src/lite-yt-embed.min.js&quot;&gt;&lt;/script&gt;

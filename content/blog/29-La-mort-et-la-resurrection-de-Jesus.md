@@ -16,6 +16,13 @@ episode:
 
 Ou par votre application de podcast en ajoutant le lien : [https://catechumenat.asaintnicolas.com/feed/podcast.xml](https://catechumenat.asaintnicolas.com/feed/podcast.xml)
 
+D’autres regards sur la mort et la résurrection de Jésus :
+- la saison 6 de *The Chosen*, [gratuitement disponible en ligne](https://www.thechosen.fr/saison-6-principale/).
+- le film de Mel Gibson, *La Passion*.
+Ce sont des interprétations, forcement personnelles, avec leurs limites, leurs biais, donc à prendre avec des pincettes. Et ce sont des déchaînements de violence gratuite, donc ça choque.
+
+![The Chosen — Season 6](https://m.media-amazon.com/images/S/pv-target-images/1dfb950dbe8514a238352c44a8b762530f3efcdd406c68ecb3781b9cc96672da.jpg)
+
 ## La louange
 Voilà ce qu’on a reçu lors de notre louange :
 

@@ -22,6 +22,27 @@ Ou par votre application de podcast en ajoutant le lien : [https://catechumenat.
     </embed>
 </object>
 
+## La louange
+Voilà ce qu’on a reçu lors de notre louange :
+
+- 🎶 *Priez, ouvrez vos cœurs*
+- 🎶 *Vous qui avez soif*
+- 🎤 Invitation à crier vers le Seigneur et l’écouter « *si vous m’écoutez, si vous tendez l’oreille, j’aurais une alliance avec vous* »
+- 🎶 *Debout resplendis*
+- 🎤 Le Seigneur nous invite à être avec lui dès maintenant et d’apprendre à le voir dans notre quotidien  
+- 📖 *Psaume* 15 : l’héritage que le Seigneur veut nous donner 
+- 🎶 *Gloire à toi, Esprit de feu*
+- 🎤 Esprit-Saint donne moi ta paix, mon cœur est prêt, je veux t’accueillir 
+- 🎤 Image d’un ciel de nuit et d’un feu de camps, autour duquel des personnes se rassemblent et peuvent se voir : se rapprocher de la lumière pour être éclairer par le Seigneur 
+- 📖 *Psaume* 17, 5-7 : tu guidés nos pas 
+
+> Les liens de la mort m'entouraient, le torrent fatal m'épouvantait ; des liens infernaux m'étreignaient : j'étais pris aux pièges de la mort. Dans mon angoisse, j'appelai le Seigneur ; vers mon Dieu, je lançai un cri ; de son temple il entend ma voix : mon cri parvient à ses oreilles. (*Ps* 17, 5-7)
+
+- 🎤 Mon cœur est plus prêt à t’écouter
+- 🎤 Renouvellement de la confiance en Dieu 
+- 🎶 *Mon Père, je m’abandonne à toi*
+- 🙏 « *Jésus, j’ai confiance en toi* »
+
 ## Les vidéos du parcours adulte
 
 https://www.youtube.com/watch?v=5STxvPaKki0

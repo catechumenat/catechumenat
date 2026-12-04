@@ -16,12 +16,6 @@ episode:
 
 Ou par votre application de podcast en ajoutant le lien : [https://catechumenat.asaintnicolas.com/feed/podcast.xml](https://catechumenat.asaintnicolas.com/feed/podcast.xml)
 
-<object data="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf" type="application/pdf" width="100%" height="750px">
-    <embed src="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf" type="application/pdf">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf">Download PDF</a>.</p>
-    </embed>
-</object>
-
 ## La louange
 Voilà ce qu’on a reçu lors de notre louange :
 
@@ -42,6 +36,14 @@ Voilà ce qu’on a reçu lors de notre louange :
 - 🎤 Renouvellement de la confiance en Dieu 
 - 🎶 *Mon Père, je m’abandonne à toi*
 - 🙏 « *Jésus, j’ai confiance en toi* »
+
+## La présentation
+
+<object data="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf" type="application/pdf" width="100%" height="750px">
+    <embed src="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf" type="application/pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://catechumenat.asaintnicolas.com/29-mort-et-resurrection-de-jesus.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
 
 ## Les vidéos du parcours adulte
 

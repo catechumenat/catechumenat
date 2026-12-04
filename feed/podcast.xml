@@ -572,7 +572,7 @@ export { HeadingAnchors }
     <language>fr-FR</language>
     <copyright>© 2025–2026 Laurent Ghirardotti</copyright>
     <pubDate>2026-12-03T00:00:00Z</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 09:58:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:02:42 +0000</lastBuildDate>
     <itunes:image href="https://catechumenat.asaintnicolas.com/img/podcast-logo.jpg"></itunes:image>
     <itunes:category text="Religion &amp;amp; Spirituality">
       <itunes:category text="Christianity" />
@@ -602,10 +602,12 @@ Voilà ce qu’on a reçu lors de notre louange :
 🎤 Invitation à crier vers le Seigneur et l’écouter « si vous m’écoutez, si vous tendez l’oreille, j’aurais une alliance avec vous »
 🎶 Debout resplendis
 🎤 Le Seigneur nous invite à être avec lui dès maintenant et d’apprendre à le voir dans notre quotidien
-📖 Psaume 15 : l’héritage que le Seigneur veut nous donner
+📖 Psaume 15, l’héritage que le Seigneur veut nous donner :
+
+« Seigneur, mon partage et ma coupe : de toi dépend mon sort. La part qui me revient fait mes délices ; j'ai même le plus bel héritage ! » (Ps 15, 5-6)
+
 🎶 Gloire à toi, Esprit de feu
-🎤 Esprit-Saint donne moi ta paix, mon cœur est prêt, je veux t’accueillir
-🎤 Image d’un ciel de nuit et d’un feu de camps, autour duquel des personnes se rassemblent et peuvent se voir : se...</description>
+🎤 Esprit-Saint donne moi ta paix,...</description>
       <itunes:summary>30.19 MB
 | Durée 0:31:22
 | Télécharger
@@ -619,10 +621,12 @@ Voilà ce qu’on a reçu lors de notre louange :
 🎤 Invitation à crier vers le Seigneur et l’écouter « si vous m’écoutez, si vous tendez l’oreille, j’aurais une alliance avec vous »
 🎶 Debout resplendis
 🎤 Le Seigneur nous invite à être avec lui dès maintenant et d’apprendre à le voir dans notre quotidien
-📖 Psaume 15 : l’héritage que le Seigneur veut nous donner
+📖 Psaume 15, l’héritage que le Seigneur veut nous donner :
+
+« Seigneur, mon partage et ma coupe : de toi dépend mon sort. La part qui me revient fait mes délices ; j'ai même le plus bel héritage ! » (Ps 15, 5-6)
+
 🎶 Gloire à toi, Esprit de feu
-🎤 Esprit-Saint donne moi ta paix, mon cœur est prêt, je veux t’accueillir
-🎤 Image d’un ciel de nuit et d’un feu de camps, autour duquel des personnes se rassemblent et peuvent se voir : se...</itunes:summary>
+🎤 Esprit-Saint donne moi ta paix,...</itunes:summary>
       
       <content:encoded><![CDATA[<p><audio controls="" src="https://github.com/catechumenat/catechumenat/raw/refs/heads/main/audio/2026-12-03-La-mort-et-la-resurrection-de-Jesus.mp3" preload="metadata"><p class="audio-details">30.19 MB
 | Durée 0:31:22
@@ -637,11 +641,16 @@ Voilà ce qu’on a reçu lors de notre louange :
 <li>🎤 Invitation à crier vers le Seigneur et l’écouter « <em>si vous m’écoutez, si vous tendez l’oreille, j’aurais une alliance avec vous</em> »</li>
 <li>🎶 <em>Debout resplendis</em></li>
 <li>🎤 Le Seigneur nous invite à être avec lui dès maintenant et d’apprendre à le voir dans notre quotidien</li>
-<li>📖 <em>Psaume</em> 15 : l’héritage que le Seigneur veut nous donner</li>
+<li>📖 <em>Psaume</em> 15, l’héritage que le Seigneur veut nous donner :</li>
+</ul>
+<blockquote>
+<p>« <em>Seigneur, mon partage et ma coupe : de toi dépend mon sort. La part qui me revient fait mes délices ; j'ai même le plus bel héritage !</em> » (<em>Ps</em> 15, 5-6)</p>
+</blockquote>
+<ul>
 <li>🎶 <em>Gloire à toi, Esprit de feu</em></li>
 <li>🎤 Esprit-Saint donne moi ta paix, mon cœur est prêt, je veux t’accueillir</li>
 <li>🎤 Image d’un ciel de nuit et d’un feu de camps, autour duquel des personnes se rassemblent et peuvent se voir : se rapprocher de la lumière pour être éclairer par le Seigneur</li>
-<li>📖 <em>Psaume</em> 17, 5-7 : tu guidés nos pas</li>
+<li>📖 <em>Psaume</em> 17, 5-7 : tu guides nos pas</li>
 </ul>
 <blockquote>
 <p>« <em>Les liens de la mort m'entouraient, le torrent fatal m'épouvantait ; des liens infernaux m'étreignaient : j'étais pris aux pièges de la mort. Dans mon angoisse, j'appelai le Seigneur ; vers mon Dieu, je lançai un cri ; de son temple il entend ma voix : mon cri parvient à ses oreilles.</em> » (<em>Ps</em> 17, 5-7)</p>
@@ -1903,7 +1912,7 @@ Le texte biblique (Gn 2, 15-17 ; 3, 1-17)
 			</p>
 		</footer>
 
-		<!-- This page `/feed/podcast.xml` was built on 2026-12-04T09:58:26.736Z -->
+		<!-- This page `/feed/podcast.xml` was built on 2026-12-04T10:02:48.000Z -->
 		<script type="module" src=""></script>
 		<!-- 100% privacy-first analytics -->
 		<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>

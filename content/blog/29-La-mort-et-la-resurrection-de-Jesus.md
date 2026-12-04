@@ -36,7 +36,7 @@ Voilà ce qu’on a reçu lors de notre louange :
 - 🎤 Image d’un ciel de nuit et d’un feu de camps, autour duquel des personnes se rassemblent et peuvent se voir : se rapprocher de la lumière pour être éclairer par le Seigneur 
 - 📖 *Psaume* 17, 5-7 : tu guidés nos pas 
 
-> Les liens de la mort m'entouraient, le torrent fatal m'épouvantait ; des liens infernaux m'étreignaient : j'étais pris aux pièges de la mort. Dans mon angoisse, j'appelai le Seigneur ; vers mon Dieu, je lançai un cri ; de son temple il entend ma voix : mon cri parvient à ses oreilles. (*Ps* 17, 5-7)
+> « *Les liens de la mort m'entouraient, le torrent fatal m'épouvantait ; des liens infernaux m'étreignaient : j'étais pris aux pièges de la mort. Dans mon angoisse, j'appelai le Seigneur ; vers mon Dieu, je lançai un cri ; de son temple il entend ma voix : mon cri parvient à ses oreilles.* » (*Ps* 17, 5-7)
 
 - 🎤 Mon cœur est plus prêt à t’écouter
 - 🎤 Renouvellement de la confiance en Dieu 

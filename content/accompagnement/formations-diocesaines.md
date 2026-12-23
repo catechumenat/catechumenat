@@ -3,7 +3,9 @@
 Le diocèse de Paris propose régulièrement des formations, dont vous trouverez certains supports ici.
 
 ## Théologie et pastorale au service des catéchumènes aujourd’hui
-Journée d’étude, le 28 novembre 2026
+Journée d’étude « Théologie et pastorale au service des catéchumènes aujourd’hui », à l’Institut Catholique de Paris, le 28 novembre 2026. Replay disponible sur YouTube :
+
+https://www.youtube.com/watch?v=T6LG89J1QuI
 
 - [Mot d'introduction](/formation/mot-d-introduction-28-nov-v-3.docx)
 - [François Odinet — Se mettre à l'écoute de la parole des catéchumènes](/formation/francois-odinet-se-mettre-a-l-ecoute-de-la-parole-des-catechumenes.pptx)
